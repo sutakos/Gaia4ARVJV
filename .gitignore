@@ -1,0 +1,73 @@
+# =====================================================================
+#  Projet Gaia - .gitignore (racine du depot = dossier Gaia)
+#  Les motifs sans "/" au debut s'appliquent a tous les sous-dossiers,
+#  donc aussi a projet_unreal/ et a de futurs projets.
+# =====================================================================
+
+# ---------------------------------------------------------------------
+# Unreal Engine : tout ce qui est regenere automatiquement
+# ---------------------------------------------------------------------
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+Build/
+
+# Plugins : on garde le code, pas ce qui est compile
+**/Plugins/**/Binaries/
+**/Plugins/**/Intermediate/
+
+# Dossiers "Developers" : brouillons personnels de chaque membre
+**/Content/Developers/
+
+# Fichiers de solution generes (Unreal les recree : clic droit sur
+# le .uproject > Generate Visual Studio project files)
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+
+# ---------------------------------------------------------------------
+# IDE : Visual Studio, Rider, VS Code
+# ---------------------------------------------------------------------
+.vs/
+.idea/
+.vscode/
+*.suo
+*.user
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.opendb
+*.code-workspace
+
+# Fichiers de compilation qui pourraient trainer ailleurs
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.dll
+
+# ---------------------------------------------------------------------
+# Blender
+# ---------------------------------------------------------------------
+# Sauvegardes automatiques (.blend1, .blend2...) et fichiers temporaires
+*.blend[0-9]
+*.blend[0-9][0-9]
+*.blend@
+# Exports regeneres par les scripts (relancez le script avec la meme seed)
+gaia_world_export/
+gaia_mecha_export/
+# Python
+__pycache__/
+*.pyc
+
+# ---------------------------------------------------------------------
+# Systeme / divers
+# ---------------------------------------------------------------------
+Thumbs.db
+desktop.ini
+.DS_Store
+*.tmp
+*.bak
+~$*
